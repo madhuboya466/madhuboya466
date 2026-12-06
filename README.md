@@ -49,7 +49,7 @@ recover: detect → isolate layer → fix → verify → prevent
 
 | Project | What it is |
 |---------|-----------|
-| [**AEM-Interview-Preparation**](https://github.com/madhuboya466/AEM-Interview-Preparation) | In-depth guides on running AEM (production troubleshooting, DevOps, administration, Sling/OSGi/JCR internals, JVM diagnostics, support process, Kubernetes, Terraform) plus a speaking kit of short, memorable explanations |
+| [**AEM-Interview-Preparation**](https://github.com/madhuboya466/AEM-Interview-Preparation) | Speaking kit: short, memorable explanations of AEM architecture, Dispatcher and CDN, production troubleshooting, DevOps, internals, JVM, Kubernetes and Terraform |
 | [**theutilitytools**](https://github.com/madhuboya466/theutilitytools) | Everyday online tools (calculators, converters) in one fast, clean web app |
 | [**delivery-tracker**](https://github.com/madhuboya466/delivery-tracker) | Tracks a delivery partner's earnings and spending |
 | [**java-backend**](https://github.com/madhuboya466/java-backend) | Java backend project |
